@@ -82,43 +82,6 @@ Technology 1 | Technology 2 | Technology 3 |
 | ![Daraja API](https://img.shields.io/badge/M--Pesa_Daraja-00A859?style=for-the-badge) | ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white) | ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge) |
 | ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) | ![AI Tools](https://img.shields.io/badge/AI_Tools-412991?style=for-the-badge&logo=openai&logoColor=white) |
 
-
----
-
-📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src=""https://github-readme-stats.vercel.app/api?username=Gregogithub&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" (https://github-readme-stats.vercel.app/api?username=Gregogithub&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true)" />
-
-<img width="49%" src=""https://streak-stats.demolab.com?user=Gregogithub&theme=tokyonight&hide_border=true" (https://streak-stats.demolab.com?user=Gregogithub&theme=tokyonight&hide_border=true)" />
-
-<br/>
-
-<img width="60%" src=""https://github-readme-stats.vercel.app/api/top-langs/?username=Gregogithub&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" (https://github-readme-stats.vercel.app/api/top-langs/?username=Gregogithub&layout=compact&langs_count=10&theme=tokyonight&hide_border=true)" />
-
-</div>
-
----
-
-📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src=""https://github-readme-activity-graph.vercel.app/graph?username=Gregogithub&theme=tokyo-night&hide_border=true&area=true" (https://github-readme-activity-graph.vercel.app/graph?username=Gregogithub&theme=tokyo-night&hide_border=true&area=true)" />
-
-</div>
-
----
-
-🏆 GitHub Achievements
-
-<div align="center">
-
-<img src=""https://github-profile-trophy.vercel.app/?username=Gregogithub&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" (https://github-profile-trophy.vercel.app/?username=Gregogithub&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=2&column=4)" />
-
-</div>
-
 ---
 
 🌐 Let's Connect
