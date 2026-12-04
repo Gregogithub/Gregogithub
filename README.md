@@ -1,6 +1,6 @@
 
 
-*GREG ORATO*
+**GREG ORATO**
 
 Full-Stack Developer | Software Engineer | Tech Entrepreneur
 
