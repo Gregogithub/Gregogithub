@@ -34,35 +34,20 @@ My mission: Build technology that improves businesses and people's lives.
 
 🚀 Featured Projects
 
-1. Biometrics System
+1. Biometrics System: A biometric attendance and management application for tracking attendance and supporting administrative workflows.
+   Technologies: JavaScript, Node.js, Express, SQLite, Electron.
 
-A biometric attendance and management application for tracking attendance and supporting administrative workflows.
+2. Jobseeker Platform: A web platform designed to help users discover jobs and connect with employment opportunities.
+   Technologies: Web development technologies.
 
-Technologies: JavaScript, Node.js, Express, SQLite, Electron.
+3. Docu Imara: A digital document authentication concept for electronic stamping, signatures, and verification.
+   Status: In development.
 
-2. Jobseeker Platform
+4. GREG-SMART SaaS HUB: A centralized SaaS management platform for subscriptions, payment integrations, and monetized applications.
+   Status: In development.
 
-A web platform designed to help users discover jobs and connect with employment opportunities.
-
-Technologies: Web development technologies.
-
-3. Docu Imara
-
-A digital document authentication concept for electronic stamping, signatures, and verification.
-
-Status: In development.
-
-4. GREG-SMART SaaS HUB
-
-A centralized SaaS management platform for subscriptions, payment integrations, and monetized applications.
-
-Status: In development.
-
-5. Boma Property Platform
-
-A property discovery platform designed to help users find houses and rental properties through location-based search.
-
-Status: Planned development
+5. Boma Property Platform: A property discovery platform designed to help users find houses and rental properties through location-based search.
+   Status: Planned development
 
 ---
 🛠️ Technology Stack
