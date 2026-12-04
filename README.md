@@ -1,12 +1,12 @@
 
 
-HELLO👋, I'M GREG ORATO
+GREG ORATO
 
 Full-Stack Developer | Software Engineer | Tech Entrepreneur
 
 Building practical digital solutions from ideas.
 
-<br />\
+<br />
 
 📍 Kenya | 🌍 Open to Global Opportunities
 
