@@ -1,8 +1,6 @@
-<div align="center">
 
-<img src=""https://github.com/Gregogithub.png" (https://github.com/Gregogithub.png)" width="150" height="150" style="border-radius:50%;" alt="Greg Orato"/>
 
-GREG ORATO
+HELLO👋, I'M GREG ORATO
 
 Full-Stack Developer | Software Engineer | Tech Entrepreneur
 
